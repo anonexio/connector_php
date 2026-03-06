@@ -1,0 +1,15 @@
+{
+  "name": "anonex/api-connector",
+  "description": "Official PHP connector for the AnonEx cryptocurrency exchange API",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=7.4",
+    "textalk/websocket": "^1.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "AnonEx\\": "src/"
+    }
+  }
+}
